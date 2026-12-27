@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+.landingPage{
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+.imager{
+    height: 100%;
+    width: 100%;
+
+}
+.imager img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.containtDiv{
+    position:absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.containtDiv h1{
+       font-size:5rem;
+       line-height: 1.2;
+}
+
+.containtDiv h2{
+    font-size: 2rem;
+    
+}
+.loader{
+    height: 100vh;
+    width: 100%;
+    background-color: #010101;
+    position: fixed;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+.loaderCounter{
+    font-size: 4rem;
+    color: white;
+}
+.mask{
+    overflow: hidden;
+}
